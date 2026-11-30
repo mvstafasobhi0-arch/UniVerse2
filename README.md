@@ -95,6 +95,7 @@ python3 -m http.server 8000
 ```
 
 No install. You can also open `index.html` directly. It works on GitHub Pages or any static host.
+
 ## 🧰 Tech
 
 `HTML5` · `CSS3` · `Vanilla JavaScript` · no framework, no package manager, no build tools. The browser's `localStorage` keeps the planner, dashboard and assistant memory.
